@@ -6,6 +6,7 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed, unique |
 | `email`           | string    | not null, indexed, unique |
+| `url`             | string    | not null, indexed, unique |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -13,6 +14,7 @@
 
 * index on `username, unique: true`
 * index on `email, unique: true`
+* index on `url, unique: true`
 * index on `session_token, unique: true`
 
 ## `videos`
@@ -22,12 +24,14 @@
 | `title`           | string    | not null, indexed              |
 | `description`     | text      |                                |
 | `user_id`         | integer   | not null, indexed, foreign key |
+| `url`             | string    | not null, indexed, unique      |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 * `user_id` references `users`
 * index on `title`
 * index on `user_id`
+* index on `url, unique: true`
 
 ## `comments`
 | column name         | data type | details                        |
