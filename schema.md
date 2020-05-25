@@ -52,20 +52,24 @@
 * index on `parent_comment_id`
 
 
-## `video_votes`
+## `votes`
 | column name         | data type | details                        |
 | ------------------- | --------- | ------------------------------ |
 | `id`                | integer   | not null, primary key          |
 | `user_id`           | integer   | not null, indexed, foreign key |
-| `video_id`          | integer   | not null, indexed, foreign key |
+| `votable_id`        | integer   | not null, indexed, foreign key |
+| `votable_type`      | string    | not null, indexed, foreign key |
 | `like`              | boolean   | not null                       |
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 
+* joins `users` and `videos` or `comments`
 * `user_id` references `users`
-* `video_id` references `videos`
 * index on `user_id`
-* index on `video_id`
+* index on `votable_id`
+* index on `votable_type`
+* `[:votable_id, :votable_type]` polymorphically references `videos` or `comments`
+* `like` is `true` for likes/upvotes and `false` for dislikes/downvotes
 
 ## `views`
 | column name         | data type | details                        |
@@ -76,25 +80,11 @@
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 
+* joins `users` and `videos`
 * `user_id` references `users`
 * `video_id` references `videos`
 * index on `user_id`
 * index on `video_id`
-
-## `comment_votes`
-| column name         | data type | details                        |
-| ------------------- | --------- | ------------------------------ |
-| `id`                | integer   | not null, primary key          |
-| `user_id`           | integer   | not null, indexed, foreign key |
-| `comment_id`        | integer   | not null, indexed, foreign key |
-| `like`              | boolean   | not null                       |
-| `created_at`        | datetime  | not null                       |
-| `updated_at`        | datetime  | not null                       |
-
-* `user_id` references `users`
-* `comment_id` references `comments`
-* index on `user_id`
-* index on `comment_id`
 
 ## `subscriptions`
 | column name         | data type | details                        |
@@ -105,6 +95,7 @@
 | `created_at`        | datetime  | not null                       |
 | `updated_at`        | datetime  | not null                       |
 
+* joins subscribers (`users`) and channels (`users`)
 * `subscriber_id` references `users`
 * `channel_id` references `users`
 * index on `subscriber_id`
