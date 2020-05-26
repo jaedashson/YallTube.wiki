@@ -13,6 +13,7 @@ YallTube is a video-sharing platform that allows users to upload videos that can
 ### 3. Video upload and playback (2 days)
 * Logged in users can upload videos
 * Logged in users and guests and logged in users can watch videos
+* Logged in users can edit and delete their videos
 
 ### 4. Likes/dislikes for videos (2 days)
 * Logged in users can like and dislike videos
@@ -20,10 +21,12 @@ YallTube is a video-sharing platform that allows users to upload videos that can
 
 ### 5. Comments (2 days)
 * Logged in users can comment on videos 
-* Logged in users can reply to comments 
+* Logged in users can reply to comments
+* Logged in users can edit and delete their comments
 
 ### 6. Search (2 days)
-* Logged in users and guests can search for users and channels 
+* Logged in users and guests can search for videos by title
+* Logged in users and guests can search for users and channels
 
 ### 7. Production README (0.5 days)
 
