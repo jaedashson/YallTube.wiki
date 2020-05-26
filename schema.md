@@ -71,7 +71,7 @@
 * `[:votable_id, :votable_type]` polymorphically references `videos` or `comments`
 * `like` is `true` for likes/upvotes and `false` for dislikes/downvotes
 
-## `views`
+## `views` (bonus)
 | column name         | data type | details                        |
 | ------------------- | --------- | ------------------------------ |
 | `id`                | integer   | not null, primary key          |
@@ -87,7 +87,7 @@
 * index on `video_id`
 * A user can view a video multiple times
 
-## `subscriptions`
+## `subscriptions` (bonus)
 | column name         | data type | details                        |
 | ------------------- | --------- | ------------------------------ |
 | `id`                | integer   | not null, primary key          |
