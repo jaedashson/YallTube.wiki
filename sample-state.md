@@ -124,7 +124,7 @@
     loading: false
   },
   errors: {
-    videoUploadForm: ["Must upload a video file", "Title cannot be blank"]
+    videoUploadForm: ["Must upload a video file", "Title cannot be blank"],
     commentForm: ["Comment cannot be blank"]
   },
   session: {
