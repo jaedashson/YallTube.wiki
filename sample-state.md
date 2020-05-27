@@ -54,7 +54,7 @@
         viewCount: 1129619,
         likeCount: 1942,
         dislikeCount: 1943,
-        commentIds: [101, 102, 103]
+        commentIds: [101, 102, 103],
         date: 2020-01-01
       },
       12: {
@@ -66,7 +66,7 @@
         viewCount: 320000000,
         likeCount: 450,
         dislikeCount: 39,
-        commentIds: [201, 202]
+        commentIds: [201, 202],
         date: 2020-02-01
       },
     },
@@ -86,7 +86,7 @@
         video_id: 11,
         author_id: 1002,
         upvoteCount: 0,
-        downvoteCount: 0
+        downvoteCount: 0,
         date: 2020-01-02
       },
       103: {
@@ -96,7 +96,7 @@
         author_id: 1003,
         parent_comment_id: 102,
         upvoteCount: 1000,
-        downvoteCount: 0
+        downvoteCount: 0,
         date: 2020-01-03
       },
       201: {
@@ -105,7 +105,7 @@
         video_id: 12,
         author_id: 2001,
         upvoteCount: 50,
-        downvoteCount: 50
+        downvoteCount: 50,
         date: 2020-02-01
       },
       202: {
@@ -115,7 +115,7 @@
         author_id: 2002,
         parent_comment_id: 201,
         upvoteCount: 50,
-        downvoteCount: 50
+        downvoteCount: 50,
         date: 2020-02-02
       }
     }
@@ -124,6 +124,7 @@
     loading: false
   },
   errors: {
+    videoUploadForm: ["Must upload a video file"]
     commentForm: ["Comment cannot be blank"]
   },
   session: {
