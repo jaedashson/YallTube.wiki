@@ -50,7 +50,7 @@
         title: "Kids React to the Battle of Stalingrad",
         description: "Kids say the darnedest things about the bloodiest battle of the Second World War",
         uploaderId: 1,
-	      url: "yalltube.com/videos/1",
+	url: "yalltube.com/videos/1",
         viewCount: 1129619,
         likeCount: 1942,
         dislikeCount: 1943,
@@ -124,7 +124,7 @@
     loading: false
   },
   errors: {
-    videoUploadForm: ["Must upload a video file"]
+    videoUploadForm: ["Must upload a video file", "Title cannot be blank"]
     commentForm: ["Comment cannot be blank"]
   },
   session: {
