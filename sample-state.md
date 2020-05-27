@@ -5,7 +5,6 @@
       1: {
         id: 1,
         username: "kids_react",
-        url: "yalltube.com/users/1",
         channelViewCount: 2000000,
         subscriberCount: 6000,
         videoIds: [11, 20, 21]
@@ -13,7 +12,6 @@
       2: {
         id: 2,
         username: "charles_domery",
-        url: "yalltube.com/users/2",
         channelViewCount: 7000000000,
         subscriberCount: 6000000,
         videoIds: [8, 9, 10, 12]
@@ -21,27 +19,22 @@
       1001: {
         id: 1001,
         username: "gen_chuikov",
-        url: "yalltube.com/users/1001"
       },
       1002: {
         id: 1002,
         username: "xxx_red_army_xxx",
-        url: "yalltube.com/users/1002"
       },
       1003: {
         id: 1003,
         username: "moist_nugget",
-        url: "yalltube.com/users/1003"
       },
       2001: {
         id: 2001,
         username: "i_luv_durian",
-        url: "yalltube.com/users/2001"
       },
       2002: {
         id: 2002,
         username: "i_h8_durian",
-        url: "yalltube.com/users/2002"
       }
     }
     videos: {
@@ -50,7 +43,6 @@
         title: "Kids React to the Battle of Stalingrad",
         description: "Kids say the darnedest things about the bloodiest battle of the Second World War",
         uploaderId: 1,
-	url: "yalltube.com/videos/1",
         viewCount: 1129619,
         likeCount: 1942,
         dislikeCount: 1943,
@@ -62,7 +54,6 @@
         title: "Durian mukbang",
         description: "20 durians in one sitting challenge",
         uploaderId: 2,
-        url: "yalltube.com/videos/2",
         viewCount: 320000000,
         likeCount: 450,
         dislikeCount: 39,
