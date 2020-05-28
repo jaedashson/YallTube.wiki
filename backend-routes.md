@@ -8,7 +8,7 @@
 ### `users`
 * `GET /api/users` - return users filtered by `data`/`params`
   * used when making a query in the search bar
-* `GET /api/users/:user_id` - return a user's profile
+* `GET /api/users/:user_id` - return a user
 * `POST /api/users` - sign up
 
 ### `session`
@@ -18,7 +18,7 @@
 ### `videos`
 * `GET /api/videos` - return videos filtered by `data`/`params`
   * used when making a query in the search bar
-* `GET /api/users/:user_id/videos` - return a user's videos
+* `GET /api/users/:user_id/videos` - return a channel's videos
 * `GET /api/videos/:id` - return a video
 * `POST /api/videos` - upload a video
   * set `uploader_id` to `current_user.id`
