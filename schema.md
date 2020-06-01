@@ -13,7 +13,6 @@
 
 * index on `username, unique: true`
 * index on `email, unique: true`
-* index on `url, unique: true`
 * index on `session_token, unique: true`
 
 ## `videos`
@@ -29,7 +28,6 @@
 * `uploader_id` references `users`
 * index on `title`
 * index on `uploader_id`
-* index on `url, unique: true`
 
 ## `comments`
 | column name         | data type | details                        |
