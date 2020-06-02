@@ -119,6 +119,6 @@
     commentForm: ["Comment cannot be blank"]
   },
   session: {
-    currentUserId: 1003
+    id: 1003
   }
 }
